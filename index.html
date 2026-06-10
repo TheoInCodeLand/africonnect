@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ═══ PRIMARY SEO ═══ -->
+<title>AfriConnect | Web Design, Hosting, Email &amp; Mobile Apps in South Africa</title>
+<meta name="description" content="AfriConnect is South Africa's trusted digital partner. We design websites, provide web &amp; email hosting, build mobile apps, and fully digitalise your business — end to end, start to finish.">
+<meta name="keywords" content="web design South Africa, website hosting South Africa, email hosting, mobile app development, business digitalisation, Pretoria web design, South Africa digital agency, website maintenance, e-commerce website South Africa">
+<meta name="author" content="AfriConnect">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.africonnect.co.za">
+
+<!-- ═══ OPEN GRAPH ═══ -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.africonnect.co.za">
+<meta property="og:title" content="AfriConnect — Your Digital Partner in Africa">
+<meta property="og:description" content="Websites, hosting, email, mobile apps and full business digitalisation. AfriConnect connects your business to the digital world.">
+<meta property="og:image" content="https://www.africonnect.co.za/og-image.jpg">
+<meta property="og:locale" content="en_ZA">
+<meta property="og:site_name" content="AfriConnect">
+
+<!-- ═══ TWITTER CARD ═══ -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AfriConnect — Web Design, Hosting &amp; Mobile Apps">
+<meta name="twitter:description" content="End-to-end digital services for South African businesses. Websites, hosting, email, mobile apps and more.">
+<meta name="twitter:image" content="https://www.africonnect.co.za/og-image.jpg">
+
+<!-- ═══ SCHEMA MARKUP ═══ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "AfriConnect",
+  "description": "End-to-end digital services including web design, web hosting, email hosting, mobile app development, and business digitalisation.",
+  "url": "https://www.africonnect.co.za",
+  "telephone": "+27-XXX-XXX-XXXX",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Pretoria",
+    "addressRegion": "Gauteng",
+    "addressCountry": "ZA"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -25.7461,
+    "longitude": 28.1881
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "08:00",
+    "closes": "17:00"
+  },
+  "sameAs": [
+    "https://www.facebook.com/africonnect",
+    "https://www.instagram.com/africonnect",
+    "https://www.linkedin.com/company/africonnect"
+  ],
+  "priceRange": "RR",
+  "serviceArea": {
+    "@type": "Country",
+    "name": "South Africa"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Digital Services",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Website Design & Development"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Web Hosting"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Email Hosting"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mobile App Development"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Business Digitalisation"}}
+    ]
+  }
+}
+</script>
+
+<!-- ═══ FONTS ═══ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+    <!-- ════════ NAV ════════ -->
+    <nav id="main-nav" aria-label="Main navigation">
+    <a href="#" class="nav-logo" aria-label="AfriConnect Home">AfriConnect</a>
+    <ul class="nav-links" id="nav-links-desktop">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#features">Why Us</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Blog</a></li>
+    </ul>
+    <div class="nav-right">
+        <a href="#" class="nav-login">Sign in</a>
+        <a href="#contact" class="nav-btn">Get a Quote</a>
+        <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+        <div class="mobile-drawer-inner">
+            <nav class="mobile-nav" aria-label="Mobile navigation">
+                <a href="#services" class="mobile-nav-link">Services</a>
+                <a href="#features" class="mobile-nav-link">Why Us</a>
+                <a href="#pricing" class="mobile-nav-link">Pricing</a>
+                <a href="#" class="mobile-nav-link">Portfolio</a>
+                <a href="#" class="mobile-nav-link">Blog</a>
+            </nav>
+            <div class="mobile-nav-footer">
+                <a href="#" class="mobile-nav-signin">Sign in</a>
+                <a href="#contact" class="mobile-nav-cta">Get a free quote →</a>
+            </div>
+        </div>
+    </div>
+    <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
+
+    <!-- ════════ HERO ════════ -->
+    <section class="hero" aria-label="Hero section">
+    <div class="hero-bg-img" aria-hidden="true"></div>
+    <div class="hero-grid" id="hero-grid" aria-hidden="true"></div>
+    <div class="hero-radial" aria-hidden="true"></div>
+
+    <div class="hero-text">
+        <p class="hero-eyebrow" id="h-eyebrow">Your Digital Partner in Africa</p>
+
+        <h1 class="hero-h1">
+        <span class="word-line"><span class="word-inner" id="hl-0">Your business,</span></span>
+        <span class="word-line"><span class="word-inner" id="hl-1">online &amp; <em>growing.</em></span></span>
+        </h1>
+
+        <p class="hero-sub" id="h-sub">
+        AfriConnect designs, builds, hosts and maintains everything your business needs in the digital world — websites, email, mobile apps, and beyond.
+        </p>
+
+        <div class="hero-ctas" id="h-ctas">
+        <a href="#contact" class="btn-solid">Get a free consultation</a>
+        <a href="#services" class="btn-outline">Explore our services &nbsp;→</a>
+        </div>
+    </div>
+
+    <!-- Browser mockup -->
+    <div class="hero-mockup-wrap" id="h-mockup" style="display:none;">
+        <div class="browser">
+        <div class="browser-chrome">
+            <div class="b-dots">
+            <div class="b-dot"></div>
+            <div class="b-dot"></div>
+            <div class="b-dot"></div>
+            </div>
+            <div class="b-url">yourbusiness.africonnect.co.za</div>
+            <div class="b-spacer"></div>
+        </div>
+        <div class="b-site" style="padding:0;overflow:hidden;position:relative;">
+            <img
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80&fit=crop"
+              alt="Modern business website on screen"
+              style="width:100%;height:340px;object-fit:cover;object-position:top;display:block;"
+              loading="lazy"
+            />
+            <div style="position:absolute;inset:0;background:linear-gradient(to bottom, transparent 55%, rgba(10,10,10,0.8) 100%);pointer-events:none;"></div>
+            <div style="position:absolute;bottom:24px;left:28px;z-index:2;">
+              <span style="display:inline-block;background:rgba(34,208,122,0.9);color:#000;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:4px 12px;border-radius:4px;margin-bottom:10px;">AfriConnect Client</span>
+              <div style="font-size:22px;font-weight:500;color:#fff;letter-spacing:-0.5px;line-height:1.2;">Growing a Business<br>Starts Online</div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <div class="corousel-section">
+        <div class="item left">
+            <img src="https://i.pinimg.com/1200x/67/6e/40/676e40f6be2b3524f4b4d72c3f261961.jpg" alt="">
+        </div>
+        <div class="item center">
+            <img src="https://media-www.sqspcdn.com/images/pages/homepage-2025/grow-your-business/invoicing-desktop-2500w.webp" alt="">
+        </div>
+        <div class="item right">
+            <img src="https://media-www.sqspcdn.com/images/pages/homepage-2025/grow-your-business/online-store-desktop-2500w.webp" alt="">
+        </div>
+    </div>
+
+    </section>
+
+    <!-- ════════ EVERYTHING YOUR BUSINESS NEEDS ════════ -->
+    <section class="grow-section" id="services" aria-label="Services">
+        <div class="grow-header">
+            <h2 class="grow-h2">Everything your business needs online</h2>
+            <p class="grow-sub">One partner. Every digital service. Zero headaches.</p>
+        </div>
+
+        <div class="grow-tabs" id="grow-tabs" role="tablist" aria-label="Services carousel">
+            <button class="grow-tab active" data-index="0" role="tab" aria-selected="true">Website Design</button>
+            <button class="grow-tab" data-index="1" role="tab" aria-selected="false">Web Hosting</button>
+            <button class="grow-tab" data-index="2" role="tab" aria-selected="false">Email Hosting</button>
+            <button class="grow-tab" data-index="3" role="tab" aria-selected="false">Mobile Apps</button>
+            <button class="grow-tab" data-index="4" role="tab" aria-selected="false">Digitalisation</button>
+            <button class="grow-tab" data-index="5" role="tab" aria-selected="false">Maintenance</button>
+            <button class="grow-tab" data-index="6" role="tab" aria-selected="false">SEO</button>
+            <button class="grow-tab" data-index="7" role="tab" aria-selected="false">E-Commerce</button>
+        </div>
+
+        <div class="grow-carousel-outer">
+            <div class="grow-track" id="grow-track">
+
+                <!-- 0: Website Design -->
+                <div class="grow-card" style="--card-bg: #0f1f15;">
+                    <div class="grow-card-inner" style="background:#0f1f15;">
+                        <div class="grow-card-text">
+                            <h3 class="grow-card-title">Websites that win clients</h3>
+                            <p class="grow-card-desc">We design and develop custom websites for every industry — from clean business sites to powerful portfolios and full e-commerce stores. Built to convert visitors into paying customers.</p>
+                        </div>
+                        <div class="grow-card-visual">
+                            <div class="grow-card-img-wrap">
+                                <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&q=80&fit=crop" alt="Web design on a laptop" loading="lazy" />
+                                <div class="grow-card-img-overlay">
+                                    <div class="gv-service-card" style="box-shadow:0 12px 40px rgba(0,0,0,0.5);">
+                                        <div class="gv-svc-row"><div class="gv-svc-icon" style="background:rgba(34,208,122,0.2)"></div><div class="gv-svc-info"><div class="gv-svc-line w60"></div><div class="gv-svc-line w40"></div></div><div class="gv-svc-price">Custom</div></div>
+                                        <div class="gv-svc-row" style="margin-top:14px"><div class="gv-svc-icon" style="background:rgba(34,208,122,0.1)"></div><div class="gv-svc-info"><div class="gv-svc-line w80"></div><div class="gv-svc-line w50"></div></div><div class="gv-svc-price">Mobile-first</div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 1: Web Hosting -->
+                <div class="grow-card" style="--card-bg: #101a24;">
+                    <div class="grow-card-inner" style="background:#101a24;">
+                        <div class="grow-card-text">
+                            <h3 class="grow-card-title">Fast, reliable hosting</h3>
+                            <p class="grow-card-desc">Keep your site online, fast, and secure 24/7. Our hosting infrastructure is built for South African businesses, with local server options for lightning-fast load times.</p>
+                        </div>
+                        <div class="grow-card-visual">
+                            <div class="grow-card-img-wrap">
+                                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80&fit=crop" alt="Server infrastructure" loading="lazy" />
+                                <div class="grow-card-img-overlay">
+                                    <div class="gv-calendar" style="box-shadow:0 12px 40px rgba(0,0,0,0.5);">
+                                        <div class="gv-cal-month">Uptime Monitor</div>
+                                        <div class="gv-cal-days">
+                                            <div class="gv-cal-day active">99</div>
+                                            <div class="gv-cal-day">.9</div>
+                                            <div class="gv-cal-day">%</div>
+                                        </div>
+                                        <div class="gv-cal-slot booked">✓ SSL Certificate included</div>
+                                        <div class="gv-cal-slot booked">✓ Daily backups</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2: Email Hosting -->
+                <div class="grow-card" style="--card-bg: #1a1a2e;">
+                    <div class="grow-card-inner" style="background:#1a1a2e;">
+                        <div class="grow-card-text">
+                            <h3 class="grow-card-title">Professional business email</h3>
+                            <p class="grow-card-desc">Stop using Gmail for business. Get a professional email at your domain — hello@yourbusiness.co.za. Build trust with every email you send, from day one.</p>
+                        </div>
+                        <div class="grow-card-visual">
+                            <div class="grow-card-img-wrap">
+                                <img src="https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=600&q=80&fit=crop" alt="Professional email communication" loading="lazy" />
+                                <div class="grow-card-img-overlay">
+                                    <div class="gv-invoice" style="box-shadow:0 12px 40px rgba(0,0,0,0.5);">
+                                        <div class="gv-invoice-header">
+                                            <div class="gv-invoice-logo">AfriConnect<br><span>Email Hosting</span></div>
+                                            <div class="gv-invoice-num">inbox</div>
+                                        </div>
+                                        <div class="gv-invoice-to">
+                                            <div class="gv-invoice-label">New message from</div>
+                                            <div class="gv-invoice-client">info@yourbusiness.co.za</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3: Mobile Apps -->
+                <div class="grow-card" style="--card-bg: #0f1a2e;">
+                    <div class="grow-card-inner" style="background:#0f1a2e;">
+                        <div class="grow-card-text">
+                            <h3 class="grow-card-title">Mobile apps your customers love</h3>
+                            <p class="grow-card-desc">We build iOS and Android apps that extend your business beyond the browser. From booking systems to customer loyalty apps — we bring your idea to life on mobile.</p>
+                        </div>
+                        <div class="grow-card-visual">
+                            <div class="grow-card-img-wrap">
+                                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80&fit=crop" alt="Mobile app on smartphone" loading="lazy" />
+                                <div class="grow-card-img-overlay">
+                                    <div class="gv-member" style="width:220px;box-shadow:0 12px 40px rgba(0,0,0,0.5);">
+                                        <div class="gv-member-badge">iOS &amp; Android</div>
+                                        <div class="gv-member-name">Your App. Live.</div>
+                                        <div class="gv-member-status">&#10003; Fully custom-built</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4: Digitalisation -->
+                <div class="grow-card" style="--card-bg: #1a0f2e;">
+                    <div class="grow-card-inner" style="background:#1a0f2e;">
+                        <div class="grow-card-text">
+                            <h3 class="grow-card-title">Take your whole business digital</h3>
+                            <p class="grow-card-desc">Still using paper or WhatsApp to run your operations? We digitalise your entire business — from invoicing and CRM to online booking and inventory — so you can work smarter and grow faster.</p>
+                        </div>
+                        <div class="grow-card-visual">
+                            <div class="grow-card-img-wrap">
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80&fit=crop" alt="Business analytics dashboard" loading="lazy" />
+                                <div class="grow-card-img-overlay">
+                                    <div class="gv-donate" style="width:260px;box-shadow:0 12px 40px rgba(0,0,0,0.5);">
+                                        <div class="gv-donate-label">Digitalise your business</div>
+                                        <div class="gv-donate-amts" style="flex-wrap:wrap; gap:8px">
+                                            <div class="gv-donate-amt sel">CRM</div>
+                                            <div class="gv-donate-amt">Invoicing</div>
+                                            <div class="gv-donate-amt sel">Inventory</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5: Maintenance -->
+                <div class="grow-card" style="--card-bg: #0f1f1a;">
+                    <div class="grow-card-inner" style="background:#0f1f1a;">
+                        <div class="grow-card-text">
+                            <h3 class="grow-card-title">We keep your site running</h3>
+                            <p class="grow-card-desc">Websites need ongoing care — updates, security patches, speed checks, and content changes. Our maintenance plans ensure your site stays fast, secure and up to date without you lifting a finger.</p>
+                        </div>
+                        <div class="grow-card-visual">
+                            <div class="grow-card-img-wrap">
+                                <img src="https://images.unsplash.com/photo-1563206767-5b18f218e8de?w=600&q=80&fit=crop" alt="Website maintenance and security" loading="lazy" />
+                                <div class="grow-card-img-overlay">
+                                    <div class="gv-calendar" style="width:260px;box-shadow:0 12px 40px rgba(0,0,0,0.5);">
+                                        <div class="gv-cal-month">Site Health — June 2026</div>
+                                        <div class="gv-cal-slot booked">Security scan — Passed ✓</div>
+                                        <div class="gv-cal-slot booked">Plugins updated ✓</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6: SEO -->
+                <div class="grow-card" style="--card-bg: #1a1f0f;">
+                    <div class="grow-card-inner" style="background:#1a1f0f;">
+                        <div class="grow-card-text">
+                            <h3 class="grow-card-title">Get found on Google</h3>
+                            <p class="grow-card-desc">Every website we build is SEO-optimised from day one. We also offer ongoing SEO campaigns to grow your organic traffic, outrank competitors, and bring in leads while you sleep.</p>
+                        </div>
+                        <div class="grow-card-visual">
+                            <div class="grow-card-img-wrap">
+                                <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?w=600&q=80&fit=crop" alt="SEO and search rankings" loading="lazy" />
+                                <div class="grow-card-img-overlay">
+                                    <div class="gv-blog" style="box-shadow:0 12px 40px rgba(0,0,0,0.5);">
+                                        <div class="gv-blog-tag">Search Rankings</div>
+                                        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px">
+                                            <span style="font-size:11px; color:rgba(255,255,255,0.45)">Your business</span>
+                                            <span style="font-size:11px; font-weight:600; color:#22D07A">#1</span>
+                                        </div>
+                                        <div class="gv-blog-bar w70"></div>
+                                        <div class="gv-blog-meta">Organic traffic increasing · Month 3</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7: E-Commerce -->
+                <div class="grow-card" style="--card-bg: #1a1410;">
+                    <div class="grow-card-inner" style="background:#1a1410;">
+                        <div class="grow-card-text">
+                            <h3 class="grow-card-title">Sell online with confidence</h3>
+                            <p class="grow-card-desc">Launch a fully featured online store with secure checkout, Yoco/PayFast/EFT payment options, inventory management, and automated order notifications — ready for South African shoppers.</p>
+                        </div>
+                        <div class="grow-card-visual">
+                            <div class="grow-card-img-wrap">
+                                <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&q=80&fit=crop" alt="E-commerce online shopping" loading="lazy" />
+                                <div class="grow-card-img-overlay">
+                                    <div class="gv-store-grid" style="background:rgba(0,0,0,0.5);padding:16px;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,0.5);">
+                                        <div class="gv-store-item"><div class="gv-store-img" style="background:rgba(34,208,122,0.18)"></div><div class="gv-store-line w70"></div><div class="gv-store-line w45"></div></div>
+                                        <div class="gv-store-item"><div class="gv-store-img" style="background:rgba(34,180,100,0.14)"></div><div class="gv-store-line w55"></div><div class="gv-store-line w35"></div></div>
+                                        <div class="gv-store-item"><div class="gv-store-img" style="background:rgba(40,210,120,0.2)"></div><div class="gv-store-line w65"></div><div class="gv-store-line w40"></div></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- /grow-track -->
+        </div><!-- /grow-carousel-outer -->
+    </section>
+
+    <!-- ════════ TRUST LOGOS ════════ -->
+    <div class="logos-bar" aria-label="Trusted by businesses across South Africa">
+    <p class="logos-label">Trusted by businesses across South Africa</p>
+    <div class="logos-row">
+        <span class="logo-name">Nkosi Auto</span>
+        <span class="logo-name">Dlamini Logistics</span>
+        <span class="logo-name">Mthembu Law</span>
+        <span class="logo-name">Baloyi Interiors</span>
+        <span class="logo-name">Mokoena Realty</span>
+        <span class="logo-name">Sithole Media</span>
+    </div>
+    </div>
+
+    <!-- ════════ WHAT WE BUILD ════════ -->
+    <section class="templates-section" id="portfolio" aria-label="Types of websites we build">
+    <div class="templates-head">
+        <div class="templates-head-text reveal">
+        <p class="section-eyebrow">What We Build</p>
+        <h2 class="section-h2">A website for every type of business.</h2>
+        </div>
+        <a href="#" class="templates-see-all reveal d1">See our full portfolio →</a>
+    </div>
+
+    <div class="tmpl-track" id="tmpl-track">
+
+        <!-- T1: Business / Corporate -->
+        <div class="tmpl-card">
+        <div class="tmpl-preview t1" style="padding:0;overflow:hidden;position:relative;">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=480&q=80&fit=crop" alt="Corporate business website" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+            <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(0,0,0,0.65) 100%);pointer-events:none;"></div>
+        </div>
+        <div class="tmpl-overlay">
+            <div class="tmpl-meta"><div class="tmpl-title">Corporate</div><div class="tmpl-cat">Business Website</div></div>
+        </div>
+        </div>
+
+        <!-- T2: E-Commerce / Shop -->
+        <div class="tmpl-card">
+        <div class="tmpl-preview t2" style="padding:0;overflow:hidden;position:relative;">
+            <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=480&q=80&fit=crop" alt="E-commerce online store" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+            <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(0,0,0,0.65) 100%);pointer-events:none;"></div>
+        </div>
+        <div class="tmpl-overlay">
+            <div class="tmpl-meta"><div class="tmpl-title">ShopReady</div><div class="tmpl-cat">E-Commerce Store</div></div>
+        </div>
+        </div>
+
+        <!-- T3: Agency / Creative -->
+        <div class="tmpl-card">
+        <div class="tmpl-preview t3" style="padding:0;overflow:hidden;position:relative;">
+            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=480&q=80&fit=crop" alt="Creative agency design work" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+            <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(0,0,0,0.7) 100%);pointer-events:none;"></div>
+        </div>
+        <div class="tmpl-overlay">
+            <div class="tmpl-meta"><div class="tmpl-title">Agency</div><div class="tmpl-cat">Creative Agency</div></div>
+        </div>
+        </div>
+
+        <!-- T4: Restaurant / Hospitality -->
+        <div class="tmpl-card">
+        <div class="tmpl-preview t4" style="padding:0;overflow:hidden;position:relative;">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=480&q=80&fit=crop" alt="Restaurant and hospitality" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+            <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(0,0,0,0.65) 100%);pointer-events:none;"></div>
+        </div>
+        <div class="tmpl-overlay">
+            <div class="tmpl-meta"><div class="tmpl-title">Hospitality</div><div class="tmpl-cat">Restaurant &amp; Hotel</div></div>
+        </div>
+        </div>
+
+        <!-- T5: Portfolio / Photographer -->
+        <div class="tmpl-card">
+        <div class="tmpl-preview t5" style="padding:0;overflow:hidden;position:relative;">
+            <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=480&q=80&fit=crop" alt="Photography portfolio" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+            <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(0,0,0,0.65) 100%);pointer-events:none;"></div>
+        </div>
+        <div class="tmpl-overlay">
+            <div class="tmpl-meta"><div class="tmpl-title">Portfolio</div><div class="tmpl-cat">Photography &amp; Creative</div></div>
+        </div>
+        </div>
+
+        <!-- T6: Health / Professional Services -->
+        <div class="tmpl-card">
+        <div class="tmpl-preview t6" style="padding:0;overflow:hidden;position:relative;">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=480&q=80&fit=crop" alt="Professional health services" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;" />
+            <div style="position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(0,0,0,0.65) 100%);pointer-events:none;"></div>
+        </div>
+        <div class="tmpl-overlay">
+            <div class="tmpl-meta"><div class="tmpl-title">Professional</div><div class="tmpl-cat">Health &amp; Legal Services</div></div>
+        </div>
+        </div>
+
+    </div>
+    </section>
+
+    <!-- ════════ WHY CHOOSE US ════════ -->
+    <section class="features-section" id="features" aria-label="Why choose AfriConnect">
+    <div class="reveal">
+        <p class="section-eyebrow">Why AfriConnect</p>
+        <h2 class="section-h2">We're not just developers.<br>We're your digital team.</h2>
+    </div>
+
+    <div class="features-grid">
+        <div class="feat-item">
+        <div class="feat-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        </div>
+        <h3 class="feat-h3">End-to-end digital partner</h3>
+        <p class="feat-p">From your first website to a full mobile app — we handle design, development, hosting, email, maintenance, and SEO under one roof, so you don't have to manage five different vendors.</p>
+        <a href="#services" class="feat-link">See all services →</a>
+        </div>
+        <div class="feat-item">
+        <div class="feat-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/><path d="M12 3c-2.5 3-4 5.8-4 9s1.5 6 4 9M12 3c2.5 3 4 5.8 4 9s-1.5 6-4 9"/></svg>
+        </div>
+        <h3 class="feat-h3">SEO-optimised from day one</h3>
+        <p class="feat-p">Every site we build includes proper meta tags, schema markup, fast load times, and clean code structure — the technical foundations that help Google find and rank your business.</p>
+        <a href="#" class="feat-link">Learn about our SEO →</a>
+        </div>
+        <div class="feat-item">
+        <div class="feat-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        </div>
+        <h3 class="feat-h3">Mobile-first, always</h3>
+        <p class="feat-p">Over 80% of South Africans browse the web on mobile. Every site we build is designed for phones first — fast, responsive, and touch-friendly right out of the box.</p>
+        <a href="#" class="feat-link">View mobile examples →</a>
+        </div>
+        <div class="feat-item">
+        <div class="feat-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <h3 class="feat-h3">Support you can actually reach</h3>
+        <p class="feat-p">We're a South African team, in your time zone, reachable by phone, email, and WhatsApp. No support tickets going into a void — when something needs fixing, we fix it fast.</p>
+        <a href="#contact" class="feat-link">Get in touch →</a>
+        </div>
+    </div>
+    </section>
+
+    <!-- ════════ SPLIT FEATURE ════════ -->
+    <section class="split-feature" aria-label="Free consultation offer">
+    <div class="sf-left reveal">
+        <p class="section-eyebrow">How it works</p>
+        <h2 class="section-h2">We make going digital<br>simple and stress-free.</h2>
+        <p class="section-sub">Tell us about your business and what you need. We'll put together a custom plan, timeline, and quote — no technical jargon, no pressure. Most projects launch within 2–4 weeks.</p>
+        <a href="#contact" class="sf-link">Book your free consultation →</a>
+    </div>
+    <div class="sf-right" style="position:relative;overflow:hidden;">
+        <img
+          src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&q=80&fit=crop"
+          alt="Team working on a digital project"
+          style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.18;"
+          loading="lazy"
+        />
+        <div class="editor-mockup" style="position:relative;z-index:1;">
+        <div class="em-toolbar">
+            <div class="em-tool active"></div>
+            <div class="em-tool"></div>
+            <div class="em-tool"></div>
+            <div class="em-tool"></div>
+            <div class="em-sep"></div>
+            <div class="em-tool"></div>
+            <div class="em-tool"></div>
+            <div class="em-spacer"></div>
+            <div class="em-publish">Go Live</div>
+        </div>
+        <div class="em-canvas">
+            <div class="em-el em-banner"></div>
+            <div class="em-el em-img-block"></div>
+            <div class="em-el em-text-1"></div>
+            <div class="em-el em-text-2"></div>
+            <div class="em-el em-text-3"></div>
+            <div class="em-el em-btn-mock"></div>
+            <div class="em-el em-row"></div>
+            <div class="em-select">
+            <div class="em-handle tl"></div>
+            <div class="em-handle tr"></div>
+            <div class="em-handle bl"></div>
+            <div class="em-handle br"></div>
+            </div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ════════ STATS ════════ -->
+    <section class="stats-section" aria-label="AfriConnect by the numbers">
+    <div class="stats-grid">
+        <div class="stat-item">
+        <div class="stat-num">200<span class="accent">+</span></div>
+        <div class="stat-lbl">Websites Launched</div>
+        </div>
+        <div class="stat-item">
+        <div class="stat-num">99<span class="accent">%</span></div>
+        <div class="stat-lbl">Uptime Guaranteed</div>
+        </div>
+        <div class="stat-item">
+        <div class="stat-num">50<span class="accent">+</span></div>
+        <div class="stat-lbl">Businesses Digitalised</div>
+        </div>
+        <div class="stat-item">
+        <div class="stat-num"><span class="accent">★</span>5.0</div>
+        <div class="stat-lbl">Client Rating</div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ════════ PRICING ════════ -->
+    <section class="pricing-section" id="pricing" aria-label="Pricing packages">
+    <div class="pricing-head reveal">
+        <p class="section-eyebrow" style="text-align:center">Pricing</p>
+        <h2 class="section-h2">Transparent packages.<br>No hidden surprises.</h2>
+        <p class="section-sub">All packages include free consultation, setup support, and ongoing guidance. Cancel any time.</p>
+    </div>
+
+    <div class="pricing-toggle">
+        <span class="toggle-lbl">Monthly</span>
+        <div class="toggle-pill" id="ptoggle" role="switch" aria-checked="false" aria-label="Toggle annual billing">
+        <div class="toggle-nub"></div>
+        </div>
+        <span class="toggle-lbl">Annual</span>
+        <span class="annual-badge">Save 20%</span>
+    </div>
+
+    <div class="pricing-cards">
+        <!-- Starter -->
+        <div class="p-card">
+        <p class="p-plan">Starter</p>
+        <div class="p-price"><sup>R</sup><span class="pval" data-m="1499" data-a="1199">1499</span></div>
+        <p class="p-period">per month, billed <span class="pbill">monthly</span></p>
+        <div class="p-div"></div>
+        <ul class="p-feats">
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>Custom website (up to 5 pages)</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>Web hosting included</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>Professional email (5 accounts)</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>SSL certificate</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>Mobile-responsive design</li>
+        </ul>
+        <a href="#contact" class="p-btn">Get started</a>
+        </div>
+
+        <!-- Growth (featured) -->
+        <div class="p-card dark">
+        <div class="p-pop-tag">Most popular</div>
+        <p class="p-plan">Growth</p>
+        <div class="p-price"><sup>R</sup><span class="pval" data-m="2999" data-a="2399">2999</span></div>
+        <p class="p-period">per month, billed <span class="pbill">monthly</span></p>
+        <div class="p-div"></div>
+        <ul class="p-feats">
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>Everything in Starter</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>Unlimited pages</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>SEO optimisation</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>E-commerce / online store</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>Priority support &amp; maintenance</li>
+        </ul>
+        <a href="#contact" class="p-btn">Get started</a>
+        </div>
+
+        <!-- Enterprise -->
+        <div class="p-card">
+        <p class="p-plan">Enterprise</p>
+        <div class="p-price"><sup>R</sup><span class="pval" data-m="5999" data-a="4799">5999</span></div>
+        <p class="p-period">per month, billed <span class="pbill">monthly</span></p>
+        <div class="p-div"></div>
+        <ul class="p-feats">
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>Everything in Growth</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>Custom mobile app (iOS &amp; Android)</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>Full business digitalisation</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>Dedicated account manager</li>
+            <li class="p-feat"><svg class="p-check" viewBox="0 0 16 16" aria-hidden="true"><polyline points="2,8 6,12 14,4"/></svg>24/7 WhatsApp support</li>
+        </ul>
+        <a href="#contact" class="p-btn">Get started</a>
+        </div>
+    </div>
+    </section>
+
+    <!-- ════════ TESTIMONIALS ════════ -->
+    <section class="testi-section" aria-label="Client testimonials">
+    <div class="reveal" style="text-align:center">
+        <p class="section-eyebrow" style="text-align:center">Client Stories</p>
+        <h2 class="section-h2" style="text-align:center">Businesses that took the leap.</h2>
+    </div>
+
+    <div class="testi-grid">
+        <div class="testi-card">
+        <div class="testi-stars" aria-label="5 stars">
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testi-q">"Since AfriConnect launched our website, we get three times more enquiries every single week. It practically runs our new client pipeline for us."</p>
+        <div class="testi-author">
+            <div class="testi-av" style="background:linear-gradient(135deg,#22D07A,#0a9a55);overflow:hidden;padding:0;">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&q=80&fit=crop&crop=faces" alt="Thabo Nkosi" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
+            </div>
+            <div><div class="testi-name">Thabo Nkosi</div><div class="testi-role">Owner, Nkosi Auto Parts — Pretoria</div></div>
+        </div>
+        </div>
+
+        <div class="testi-card">
+        <div class="testi-stars" aria-label="5 stars">
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testi-q">"They moved our entire logistics operation online in under two weeks. Bookings, invoicing, and tracking — all from one place. AfriConnect changed the way we work."</p>
+        <div class="testi-author">
+            <div class="testi-av" style="background:linear-gradient(135deg,#4a9aff,#2a6aee);overflow:hidden;padding:0;">
+                <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=80&h=80&q=80&fit=crop&crop=faces" alt="Zanele Dlamini" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
+            </div>
+            <div><div class="testi-name">Zanele Dlamini</div><div class="testi-role">Director, Dlamini Logistics — Johannesburg</div></div>
+        </div>
+        </div>
+
+        <div class="testi-card">
+        <div class="testi-stars" aria-label="5 stars">
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg class="testi-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="testi-q">"Having a @mthembuconsulting.co.za email address made a huge difference. Clients take us seriously now. AfriConnect set everything up within 24 hours."</p>
+        <div class="testi-author">
+            <div class="testi-av" style="background:linear-gradient(135deg,#c09a40,#9a7220);overflow:hidden;padding:0;">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&q=80&fit=crop&crop=faces" alt="Sipho Mthembu" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" />
+            </div>
+            <div><div class="testi-name">Sipho Mthembu</div><div class="testi-role">CEO, Mthembu Consulting — Cape Town</div></div>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- ════════ CTA ════════ -->
+    <section class="cta-section" id="contact" aria-label="Call to action">
+    <div class="cta-radial" aria-hidden="true"></div>
+    <div class="cta-inner reveal">
+        <h2 class="cta-h2">Your business deserves<br>to be <em>online.</em></h2>
+        <p class="cta-sub">Join 200+ South African businesses that trust AfriConnect to power their digital presence. Free consultation — no commitment required.</p>
+        <div class="cta-btns">
+        <a href="mailto:hello@africonnect.co.za" class="btn-solid" style="padding:18px 44px;font-size:15px">Book a free consultation</a>
+        <a href="https://wa.me/27XXXXXXXXX" class="btn-outline" style="padding:17px 44px;font-size:15px">WhatsApp us →</a>
+        </div>
+        <p class="cta-note">Free consultation · No credit card · Launch in 2–4 weeks</p>
+    </div>
+    </section>
+
+    <!-- ════════ FOOTER ════════ -->
+    <footer aria-label="Footer">
+    <div class="foot-top">
+        <div>
+        <div class="foot-brand-logo">AfriConnect</div>
+        <p class="foot-brand-tag">End-to-end digital services for South African businesses — websites, hosting, email, mobile apps and full digitalisation.</p>
+        </div>
+        <div>
+        <p class="foot-col-title">Services</p>
+        <ul class="foot-links">
+            <li><a href="#services">Website Design</a></li>
+            <li><a href="#services">Web Hosting</a></li>
+            <li><a href="#services">Email Hosting</a></li>
+            <li><a href="#services">Mobile Apps</a></li>
+            <li><a href="#services">Digitalisation</a></li>
+        </ul>
+        </div>
+        <div>
+        <p class="foot-col-title">Resources</p>
+        <ul class="foot-links">
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Case Studies</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Support</a></li>
+        </ul>
+        </div>
+        <div>
+        <p class="foot-col-title">Company</p>
+        <ul class="foot-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Partners</a></li>
+        </ul>
+        </div>
+        <div>
+        <p class="foot-col-title">Connect</p>
+        <ul class="foot-links">
+            <li><a href="#">WhatsApp</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Twitter / X</a></li>
+        </ul>
+        </div>
+    </div>
+    <div class="foot-bottom">
+        <span class="foot-copy">© 2026 AfriConnect (Pty) Ltd. All rights reserved. Registered in South Africa.</span>
+        <div class="foot-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+        <a href="#">POPIA</a>
+        <a href="#">Accessibility</a>
+        </div>
+    </div>
+    </footer>
+
+    <!-- ════════ SCRIPTS ════════ -->
+    <script>
+        /* ── nav transition ── */
+        const nav = document.getElementById('main-nav');
+        const onScroll = () => nav.classList.toggle('nav-solid', window.scrollY > 56);
+        window.addEventListener('scroll', onScroll, { passive: true });
+
+        /* ── mobile hamburger drawer ── */
+        const hamburger = document.getElementById('nav-hamburger');
+        const drawer = document.getElementById('mobile-drawer');
+        const overlay = document.getElementById('mobile-overlay');
+        const mobileLinks = document.querySelectorAll('.mobile-nav-link, .mobile-nav-cta, .mobile-nav-signin');
+        let drawerOpen = false;
+
+        function openDrawer() {
+            drawerOpen = true;
+            hamburger.classList.add('open');
+            hamburger.setAttribute('aria-expanded', 'true');
+            drawer.classList.add('open');
+            drawer.setAttribute('aria-hidden', 'false');
+            overlay.classList.add('open');
+            overlay.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDrawer() {
+            drawerOpen = false;
+            hamburger.classList.remove('open');
+            hamburger.setAttribute('aria-expanded', 'false');
+            drawer.classList.remove('open');
+            drawer.setAttribute('aria-hidden', 'true');
+            overlay.classList.remove('open');
+            overlay.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        hamburger.addEventListener('click', () => drawerOpen ? closeDrawer() : openDrawer());
+        overlay.addEventListener('click', closeDrawer);
+        mobileLinks.forEach(link => link.addEventListener('click', closeDrawer));
+
+        /* close drawer on resize to desktop */
+        window.addEventListener('resize', () => {
+            if (window.innerWidth >= 900 && drawerOpen) closeDrawer();
+        }, { passive: true });
+
+        /* ── hero entrance sequence ── */
+        window.addEventListener('load', () => {
+        const seq = [
+            [document.getElementById('h-eyebrow'),  200,  'show'],
+            [document.getElementById('hl-0'),        420,  'show'],
+            [document.getElementById('hl-1'),        620,  'show'],
+            [document.getElementById('h-sub'),       700,  'show'],
+            [document.getElementById('h-ctas'),      860,  'show'],
+            [document.getElementById('h-mockup'),   1020,  'show'],
+        ];
+        seq.forEach(([el, delay, cls]) => setTimeout(() => el && el.classList.add(cls), delay));
+        });
+
+        /* ── hero grid parallax ── */
+        const grid = document.getElementById('hero-grid');
+        window.addEventListener('scroll', () => {
+        if (grid) grid.style.transform = `translateY(${window.scrollY * 0.28}px)`;
+        }, { passive: true });
+
+        /* ── intersection observer ── */
+        const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('show'); });
+        }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal, .feat-item, .stat-item, .p-card, .testi-card').forEach(el => io.observe(el));
+
+        /* ── template drag-scroll ── */
+        const track = document.getElementById('tmpl-track');
+        let drag = false, sx, sl;
+
+        track.addEventListener('mousedown', e => {
+        drag = true; track.classList.add('dragging');
+        sx = e.pageX - track.offsetLeft;
+        sl = track.scrollLeft;
+        });
+        document.addEventListener('mouseup', () => { drag = false; track.classList.remove('dragging'); });
+        document.addEventListener('mousemove', e => {
+        if (!drag) return;
+        e.preventDefault();
+        track.scrollLeft = sl - (e.pageX - track.offsetLeft - sx);
+        });
+
+        /* ── grow carousel (touch + click) ── */
+        (function() {
+            const track = document.getElementById('grow-track');
+            const tabs  = document.querySelectorAll('.grow-tab');
+            const cards = document.querySelectorAll('.grow-card');
+            const total = cards.length;
+            let current = 0;
+            let timer;
+
+            function goTo(idx) {
+                current = (idx + total) % total;
+                const cardW = track.querySelector('.grow-card').offsetWidth;
+                const gap = 24;
+                const outerW = track.parentElement.offsetWidth;
+                const offset = current * (cardW + gap) - (outerW / 2 - cardW / 2);
+                track.style.transform = 'translateX(' + (-offset) + 'px)';
+
+                cards.forEach((c, i) => c.classList.toggle('grow-card-active', i === current));
+                tabs.forEach((t, i) => {
+                    t.classList.toggle('active', i === current);
+                    t.setAttribute('aria-selected', i === current ? 'true' : 'false');
+                });
+            }
+
+            function startTimer() {
+                clearInterval(timer);
+                timer = setInterval(() => goTo(current + 1), 4500);
+            }
+
+            tabs.forEach((tab, i) => {
+                tab.addEventListener('click', () => { goTo(i); startTimer(); });
+            });
+
+            /* touch swipe on carousel */
+            let touchStartX = 0;
+            track.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+            track.addEventListener('touchend', e => {
+                const dx = e.changedTouches[0].clientX - touchStartX;
+                if (Math.abs(dx) > 50) { goTo(dx < 0 ? current + 1 : current - 1); startTimer(); }
+            }, { passive: true });
+
+            goTo(0);
+            startTimer();
+
+            window.addEventListener('resize', () => goTo(current), { passive: true });
+        })();
+
+        /* ── pricing toggle ── */
+        const ptoggle = document.getElementById('ptoggle');
+        let annual = false;
+
+        ptoggle.addEventListener('click', () => {
+        annual = !annual;
+        ptoggle.classList.toggle('on', annual);
+        ptoggle.setAttribute('aria-checked', annual ? 'true' : 'false');
+        document.querySelectorAll('.pval').forEach(el => {
+            const from = parseInt(el.textContent);
+            const to   = parseInt(annual ? el.dataset.a : el.dataset.m);
+            if (from === to) return;
+            const t0 = performance.now();
+            const dur = 380;
+            const tick = now => {
+            const p = Math.min((now - t0) / dur, 1);
+            const e = 1 - Math.pow(1 - p, 3);
+            el.textContent = Math.round(from + (to - from) * e);
+            if (p < 1) requestAnimationFrame(tick);
+            };
+            requestAnimationFrame(tick);
+        });
+        document.querySelectorAll('.pbill').forEach(el => {
+            el.textContent = annual ? 'annually' : 'monthly';
+        });
+        });
+    </script>
+
+</body>
+</html>
